@@ -1,6 +1,6 @@
 # 🚀 SpendIO 2.0 - AI-Powered Expense Tracker
 
-SpendIO is a next-generation, full-stack personal finance application. It moves beyond traditional manual data entry by leveraging **Generative AI (Google Gemini)** to read physical receipts, analyze spending habits, and act as a conversational financial advisor. Wrapped in a stunning, fully responsive Dark Glassmorphism UI.
+SpendIO is a next-generation, full-stack personal finance application. It moves beyond traditional manual data entry by leveraging **Generative AI (Google Gemini)** to read physical receipts, analyze spending habits, and act as a conversational financial advisor. Wrapped in a stunning, fully responsive Dark Glassmorphism UI.It helps to track the expenses.
 
 ## ✨ Key Features
 
